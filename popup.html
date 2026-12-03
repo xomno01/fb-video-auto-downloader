@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FB Video & Reel Auto Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div>
+          <h1 class="title">FB Video Downloader</h1>
+          <p class="subtitle" id="page-status">Đang kiểm tra tab...</p>
+        </div>
+        <button class="btn btn-ghost" id="btn-rescan" type="button" title="Quét lại trang">
+          Quét lại
+        </button>
+      </header>
+
+      <section class="settings">
+        <label class="toggle-row">
+          <span>Tự động tải (Reel / Watch)</span>
+          <input type="checkbox" id="toggle-auto" />
+        </label>
+        <label class="toggle-row">
+          <span>Ưu tiên chất lượng HD</span>
+          <input type="checkbox" id="toggle-hd" />
+        </label>
+      </section>
+
+      <main class="video-list" id="video-list">
+        <div class="empty-state" id="empty-state">
+          <p class="empty-title">Chưa bắt được video nào trên tab này.</p>
+          <p class="empty-hint">
+            Hãy mở một Facebook Reel/Video hoặc nhấn Play vài giây rồi bấm "Quét lại".
+          </p>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span id="history-count">Đã tải: 0 video</span>
+        <button class="btn-link" id="btn-clear-history" type="button">Xóa lịch sử</button>
+      </footer>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
